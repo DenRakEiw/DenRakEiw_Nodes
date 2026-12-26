@@ -203,3 +203,9 @@ Flux LayerDiffuse Decoder → Save Transparent Image
 ## 🙏 Acknowledgments
 
 Thanks to **[RedAIGC](https://github.com/RedAIGC)** (Flux LayerDiffuse), **[lllyasviel](https://github.com/lllyasviel)** (LayerDiffuse foundation), **[Xavier Jara / trmz](https://huggingface.co/trmz/flux2-klein-alpha)** (AlphaVAE 4-channel `AutoencoderKLFlux2`), and **[lum3on](https://github.com/lum3on)** (support & inspiration).
+
+## 📄 License
+
+GPL-3.0, see [LICENSE](LICENSE). The latent upscaler builds on
+[Ttl's ComfyUi_NNLatentUpscale](https://github.com/Ttl/ComfyUi_NNLatentUpscale), which is GPL-3.0.
+Third-party code keeps the terms of its authors.
